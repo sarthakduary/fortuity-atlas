@@ -31,6 +31,6 @@ Edit `papers.json`. Each entry includes an arXiv ID, current title, author names
 
 ## Coverage and sources
 
-The collection is a curated snapshot checked on 13 November 2026. It combines searches for fortuity and fortuitous cohomology with reference chaining and selected foundational work. It aims for broad coverage but is not guaranteed exhaustive. Core/background labels and summaries are editorial. Inclusion does not establish that every candidate state survives quantum corrections or represents a black-hole microstate.
+The collection was initially checked on 13 November 2026. An incremental update on 19 November 2026 added arXiv:2611.24160 after checking its official arXiv record. It combines searches for fortuity and fortuitous cohomology with reference chaining and selected foundational work. It aims for broad coverage but is not guaranteed exhaustive. Core/background labels and summaries are editorial. Inclusion does not establish that every candidate state survives quantum corrections or represents a black-hole microstate.
 
 See [SOURCES.md](SOURCES.md) for scope, verification notes, and source links. Linked papers remain subject to their authors' licenses. This website is independent of arXiv.

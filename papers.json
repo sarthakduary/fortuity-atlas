@@ -1,7 +1,27 @@
 {
-  "updated": "2026-11-13",
+  "updated": "2026-11-19",
   "scope": "Research bibliography of arXiv hep-th papers centrally developing or applying fortuity, plus selected direct precursors. Current arXiv titles and summaries, dated by first submission. Broader related literature remains selective.",
   "papers": [
+    {
+      "id": "2611.24160",
+      "title": "Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring",
+      "authors": [
+        "Botao Li",
+        "Kangning Liu",
+        "Chi-Ming Chang"
+      ],
+      "date": "2026-11-18",
+      "category": "hep-th",
+      "topics": [
+        "N=4 SYM",
+        "Quantum corrections",
+        "Other models"
+      ],
+      "kind": "core",
+      "summary": "Uses holomorphic Feynman diagrams to construct the quantum BPS ring and compute loop corrections, assuming twisting commutes with quantization. A census identifies new fortuitous classes and one-loop lifts in N=4 SYM, with no two-loop lifts in the sectors tested.",
+      "url": "https://arxiv.org/abs/2611.24160",
+      "pdf": "https://arxiv.org/pdf/2611.24160"
+    },
     {
       "id": "2611.13097",
       "title": "BPS Bootstrap",

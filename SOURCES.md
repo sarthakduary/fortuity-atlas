@@ -1,6 +1,8 @@
 # Sources and editorial scope
 
-Checked: 13 November 2026.
+Initial collection checked: 13 November 2026.
+
+Latest addition checked: 19 November 2026 — arXiv:2611.24160, using the official arXiv abstract and submission metadata. This incremental update adds one paper; it does not represent a new survey of the full literature.
 
 This collection contains verified arXiv hep-th records about fortuity and selected supporting literature. Discovery used searches for fortuity, fortuitous cohomology, monotone states, and black-hole cohomologies, followed by reference chaining, including the bibliography of arXiv:2611.04722. Current abstract pages were used for titles, authors, subject categories, summaries and original submission dates; HTML versions were used where needed.
 
@@ -18,6 +20,7 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 
 | arXiv | Title | Original submission | Scope |
 | --- | --- | --- | --- |
+| [2611.24160](https://arxiv.org/abs/2611.24160) | Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring | 2026-11-18 | core |
 | [2611.13097](https://arxiv.org/abs/2611.13097) | BPS Bootstrap | 2026-11-09 | background |
 | [2611.04722](https://arxiv.org/abs/2611.04722) | Fortuitous BMN Operators from Multiple Cores | 2026-11-03 | core |
 | [2610.36035](https://arxiv.org/abs/2610.36035) | BPS Chaos and Fortuity in Higgs Branches I: The Gepner Point | 2026-10-26 | core |
