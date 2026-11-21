@@ -2,7 +2,7 @@
 
 Initial collection checked: 13 November 2026.
 
-Latest addition checked: 19 November 2026 — arXiv:2611.24160, using the official arXiv abstract and submission metadata. This incremental update adds one paper; it does not represent a new survey of the full literature.
+Latest addition checked: 20 November 2026 — arXiv:2611.23173, using the official arXiv abstract and submission metadata. This incremental update adds one paper; it does not represent a new survey of the full literature.
 
 This collection contains verified arXiv hep-th records about fortuity and selected supporting literature. Discovery used searches for fortuity, fortuitous cohomology, monotone states, and black-hole cohomologies, followed by reference chaining, including the bibliography of arXiv:2611.04722. Current abstract pages were used for titles, authors, subject categories, summaries and original submission dates; HTML versions were used where needed.
 
@@ -21,6 +21,7 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 | arXiv | Title | Original submission | Scope |
 | --- | --- | --- | --- |
 | [2611.24160](https://arxiv.org/abs/2611.24160) | Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring | 2026-11-18 | core |
+| [2611.23173](https://arxiv.org/abs/2611.23173) | The Pfaffian sector of SO(2N) BPS cohomology: brane excitations, triality and fortuity | 2026-11-17 | core |
 | [2611.13097](https://arxiv.org/abs/2611.13097) | BPS Bootstrap | 2026-11-09 | background |
 | [2611.04722](https://arxiv.org/abs/2611.04722) | Fortuitous BMN Operators from Multiple Cores | 2026-11-03 | core |
 | [2610.36035](https://arxiv.org/abs/2610.36035) | BPS Chaos and Fortuity in Higgs Branches I: The Gepner Point | 2026-10-26 | core |
@@ -61,3 +62,8 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 | [2306.04693](https://arxiv.org/abs/2306.04693) | Following Black Hole States | 2023-06-07 | background |
 | [2304.10155](https://arxiv.org/abs/2304.10155) | Towards quantum black hole microstates | 2023-04-20 | background |
 | [2209.06728](https://arxiv.org/abs/2209.06728) | Words to describe a black hole | 2022-09-14 | background |
+
+## Incremental additions
+
+- 19 November 2026: added arXiv:2611.24160 after checking its official arXiv record.
+- 20 November 2026: added arXiv:2611.23173 after checking its official arXiv record. The Pfaffian and trace coverings are distinguished in the summary; all-orders protection is a perturbative statement.

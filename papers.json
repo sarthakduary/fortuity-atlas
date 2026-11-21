@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-20",
   "scope": "Research bibliography of arXiv hep-th papers centrally developing or applying fortuity, plus selected direct precursors. Current arXiv titles and summaries, dated by first submission. Broader related literature remains selective.",
   "papers": [
     {
@@ -21,6 +21,25 @@
       "summary": "Uses holomorphic Feynman diagrams to construct the quantum BPS ring and compute loop corrections, assuming twisting commutes with quantization. A census identifies new fortuitous classes and one-loop lifts in N=4 SYM, with no two-loop lifts in the sectors tested.",
       "url": "https://arxiv.org/abs/2611.24160",
       "pdf": "https://arxiv.org/pdf/2611.24160"
+    },
+    {
+      "id": "2611.23173",
+      "title": "The Pfaffian sector of SO(2N) BPS cohomology: brane excitations, triality and fortuity",
+      "authors": [
+        "Zheng Miao",
+        "Yuezhang Tang"
+      ],
+      "date": "2026-11-17",
+      "category": "hep-th",
+      "topics": [
+        "N=4 SYM",
+        "BMN",
+        "Quantum corrections"
+      ],
+      "kind": "core",
+      "summary": "Studies SO(2N) Pfaffian-sector BMN cohomology and constructs a non-graviton family for N ≥ 4. Triality relates the SO(8) singlet to a trace-covering fortuitous class. The authors show perturbative protection to all orders, despite one-loop lifting after restriction to SO(7).",
+      "url": "https://arxiv.org/abs/2611.23173",
+      "pdf": "https://arxiv.org/pdf/2611.23173"
     },
     {
       "id": "2611.13097",
