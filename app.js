@@ -12,7 +12,9 @@
   function bibtex(paper) {
     const tex = (value) => String(value).replace(/\\/g, '\\textbackslash{}').replace(/([&%#_])/g, '\\$1').replace(/Ψ/g, '\\ensuremath{\\Psi}').replace(/\^/g, '\\textasciicircum{}');
     const author = (name) => name === 'Robert de Mello Koch' ? '{de Mello Koch}, Robert' : name === 'Leonardo Pipolo de Gioia' ? '{Pipolo de Gioia}, Leonardo' : tex(name);
-    return `@misc{arxiv${paper.id.replace(/[^a-z0-9]/gi, '')},\n  title = {{${tex(paper.title)}}},\n  author = {${paper.authors.map(author).join(' and ')}},\n  year = {${paper.date.slice(0, 4)}},\n  eprint = {${paper.id}},\n  archivePrefix = {arXiv},\n  primaryClass = {${tex(paper.category || 'hep-th')}},\n  url = {${arxivUrl(paper)}}\n}`;
+    const pub = paper.publication;
+    const journalFields = pub ? `  journal = {${tex(pub.journal)}},\n  volume = {${tex(pub.volume)}},\n  pages = {${tex(pub.article)}},\n  doi = {${tex(pub.doi)}},\n` : '';
+    return `@${pub ? 'article' : 'misc'}{arxiv${paper.id.replace(/[^a-z0-9]/gi, '')},\n  title = {{${tex(paper.title)}}},\n  author = {${paper.authors.map(author).join(' and ')}},\n  year = {${pub?.year || paper.date.slice(0, 4)}},\n${journalFields}  eprint = {${paper.id}},\n  archivePrefix = {arXiv},\n  primaryClass = {${tex(paper.category || 'hep-th')}},\n  url = {${arxivUrl(paper)}}\n}`;
   }
   function notify(message) {
     const toast = $('#toast');
@@ -27,13 +29,19 @@
     const filtered = papers.filter((paper) => (topic === 'all' || paper.topics.includes(topic)) && (els.kind.value === 'all' || paper.kind === els.kind.value) && (year === 'all' || paper.date.startsWith(year)) && terms.every((term) => paper.searchText.includes(term)));
     return filtered.sort((a, b) => els.sort.value === 'title' ? a.title.localeCompare(b.title) : els.sort.value === 'oldest' ? a.date.localeCompare(b.date) || a.id.localeCompare(b.id) : b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
   }
+  function journalReference(paper) {
+    const pub = paper.publication;
+    if (!pub) return '';
+    const label = `${pub.journal} ${pub.volume} (${pub.year}) ${pub.article}`;
+    return ` · <a href="https://doi.org/${esc(pub.doi)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+  }
   function render() {
     const filtered = filteredPapers();
     els.count.innerHTML = `Showing <strong>${filtered.length}</strong> of <strong>${papers.length}</strong> papers`;
     els.empty.hidden = filtered.length !== 0;
     els.papers.innerHTML = filtered.map((paper) => `<article class="paper" aria-labelledby="paper-${esc(paper.id)}">
       <div class="paper-meta"><time class="paper-date" datetime="${esc(paper.date)}">${esc(dateText(paper.date))}</time><a class="paper-id" href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer" aria-label="arXiv ${esc(paper.id)}">${esc(paper.id)}</a><span class="paper-kind">${paper.kind === 'background' ? 'Background' : 'Core research'}</span></div>
-      <div class="paper-content"><h3 class="paper-title" id="paper-${esc(paper.id)}"><a href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer">${esc(paper.title)}</a></h3><p class="paper-authors">${paper.authors.map(esc).join(' · ')}</p><div class="paper-topics">${paper.topics.map((tag) => `<span class="paper-tag">${esc(tag)}</span>`).join('')}</div><details class="paper-summary"><summary>Read summary <span class="chevron" aria-hidden="true">+</span></summary><p>${esc(paper.summary)}</p></details></div>
+      <div class="paper-content"><h3 class="paper-title" id="paper-${esc(paper.id)}"><a href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer">${esc(paper.title)}</a></h3><p class="paper-authors">${paper.authors.map(esc).join(' · ')}${journalReference(paper)}</p><div class="paper-topics">${paper.topics.map((tag) => `<span class="paper-tag">${esc(tag)}</span>`).join('')}</div><details class="paper-summary"><summary>Read summary <span class="chevron" aria-hidden="true">+</span></summary><p>${esc(paper.summary)}</p></details></div>
       <div class="paper-links"><a href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer" aria-label="Read ${esc(paper.title)} on arXiv">arXiv <span aria-hidden="true">↗</span></a><a href="${arxivUrl(paper, true)}" target="_blank" rel="noopener noreferrer" aria-label="Open PDF of ${esc(paper.title)}">PDF <span aria-hidden="true">↗</span></a><button class="cite-button" type="button" data-cite="${esc(paper.id)}" aria-label="Copy BibTeX for ${esc(paper.title)}">Copy BibTeX</button></div>
     </article>`).join('');
   }

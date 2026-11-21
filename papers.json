@@ -434,6 +434,35 @@
       "pdf": "https://arxiv.org/pdf/2512.12674"
     },
     {
+      "id": "2512.07771",
+      "title": "Loop Corrected Supercharges from Holomorphic Anomalies",
+      "authors": [
+        "Kasia Budzik",
+        "Justin Kulp"
+      ],
+      "date": "2025-12-08",
+      "category": "hep-th",
+      "crossListed": [
+        "math-ph",
+        "math.QA"
+      ],
+      "topics": [
+        "Quantum corrections",
+        "N=4 SYM"
+      ],
+      "kind": "background",
+      "summary": "Derives the full one-loop correction to the supercharge in four-dimensional Lagrangian supersymmetric gauge theories, including N=4 SYM. In the holomorphic twist, higher operations compute the BRST anomaly that corrects the differential on local operators.",
+      "publication": {
+        "journal": "JHEP",
+        "volume": "08",
+        "year": "2026",
+        "article": "089",
+        "doi": "10.1007/JHEP08(2026)089"
+      },
+      "url": "https://arxiv.org/abs/2512.07771",
+      "pdf": "https://arxiv.org/pdf/2512.07771"
+    },
+    {
       "id": "2512.04146",
       "title": "Fortuity in ABJM",
       "authors": [
@@ -713,6 +742,34 @@
       "pdf": "https://arxiv.org/pdf/2407.19387"
     },
     {
+      "id": "2403.13049",
+      "title": "Higher Operations in Perturbation Theory",
+      "authors": [
+        "Davide Gaiotto",
+        "Justin Kulp",
+        "Jingxiang Wu"
+      ],
+      "date": "2024-03-19",
+      "category": "hep-th",
+      "crossListed": [
+        "math.QA"
+      ],
+      "topics": [
+        "Quantum corrections"
+      ],
+      "kind": "background",
+      "summary": "Develops a Feynman-diagram prescription for the higher operations that govern deformations, operator products and anomalies in holomorphic–topological theories. The authors derive quadratic identities expressing BRST consistency and show why loop corrections to these operations vanish in the cases with at least two topological directions.",
+      "publication": {
+        "journal": "JHEP",
+        "volume": "05",
+        "year": "2025",
+        "article": "230",
+        "doi": "10.1007/JHEP05(2025)230"
+      },
+      "url": "https://arxiv.org/abs/2403.13049",
+      "pdf": "https://arxiv.org/pdf/2403.13049"
+    },
+    {
       "id": "2402.10129",
       "title": "Holographic covering and the fortuity of black holes",
       "authors": [
@@ -769,6 +826,38 @@
       "pdf": "https://arxiv.org/pdf/2306.04693"
     },
     {
+      "id": "2306.01039",
+      "title": "Semi-Chiral Operators in 4d N=1 Gauge Theories",
+      "authors": [
+        "Kasia Budzik",
+        "Davide Gaiotto",
+        "Justin Kulp",
+        "Brian R. Williams",
+        "Jingxiang Wu",
+        "Matthew Yu"
+      ],
+      "date": "2023-06-01",
+      "category": "hep-th",
+      "crossListed": [
+        "math-ph",
+        "math.QA"
+      ],
+      "topics": [
+        "Quantum corrections"
+      ],
+      "kind": "background",
+      "summary": "Uses the holomorphic twist of four-dimensional N=1 Yang–Mills theory to track how loops change the cohomology of quarter-BPS local operators. The authors classify planar single-trace operators for SU(N) and compute the low-charge perturbative spectrum for SU(2) and SU(3).",
+      "publication": {
+        "journal": "JHEP",
+        "volume": "05",
+        "year": "2024",
+        "article": "245",
+        "doi": "10.1007/JHEP05(2024)245"
+      },
+      "url": "https://arxiv.org/abs/2306.01039",
+      "pdf": "https://arxiv.org/pdf/2306.01039"
+    },
+    {
       "id": "2304.10155",
       "title": "Towards quantum black hole microstates",
       "authors": [
@@ -805,6 +894,37 @@
       "summary": "Identifies SU(2) BPS states beyond the multi-graviton spectrum, providing an early constructive foundation for later studies of fortuitous cohomology.",
       "url": "https://arxiv.org/abs/2209.06728",
       "pdf": "https://arxiv.org/pdf/2209.06728"
+    },
+    {
+      "id": "2207.14321",
+      "title": "Feynman Diagrams in Four-Dimensional Holomorphic Theories and the Operatope",
+      "authors": [
+        "Kasia Budzik",
+        "Davide Gaiotto",
+        "Justin Kulp",
+        "Jingxiang Wu",
+        "Matthew Yu"
+      ],
+      "date": "2022-07-28",
+      "category": "hep-th",
+      "crossListed": [
+        "math-ph",
+        "math.QA"
+      ],
+      "topics": [
+        "Quantum corrections"
+      ],
+      "kind": "background",
+      "summary": "Rewrites a family of Feynman integrals in four-dimensional holomorphic theories as Fourier transforms of polytopes in loop-momentum space. The resulting geometry yields quadratic recursion relations for the integrals that enter perturbative calculations.",
+      "publication": {
+        "journal": "JHEP",
+        "volume": "07",
+        "year": "2023",
+        "article": "127",
+        "doi": "10.1007/JHEP07(2023)127"
+      },
+      "url": "https://arxiv.org/abs/2207.14321",
+      "pdf": "https://arxiv.org/pdf/2207.14321"
     }
   ]
 }

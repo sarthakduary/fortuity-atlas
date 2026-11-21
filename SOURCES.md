@@ -2,7 +2,7 @@
 
 Initial collection checked: 13 November 2026.
 
-Latest addition checked: 22 November 2026 — arXiv:2604.23549, using the official arXiv abstract and submission metadata. This incremental update adds one paper; it does not represent a new survey of the full literature.
+Latest additions checked: 22 November 2026. Four papers on perturbative methods were added under Quantum corrections.
 
 This collection contains verified arXiv hep-th records about fortuity and selected supporting literature. Discovery used searches for fortuity, fortuitous cohomology, monotone states, and black-hole cohomologies, followed by reference chaining, including the bibliography of arXiv:2611.04722. Current abstract pages were used for titles, authors, subject categories, summaries and original submission dates; HTML versions were used where needed.
 
@@ -43,6 +43,7 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 | [2601.17122](https://arxiv.org/abs/2601.17122) | Fortuitous Chaos, BPS Black Holes, and Random Matrices | 2026-01-23 | core |
 | [2512.23603](https://arxiv.org/abs/2512.23603) | Two roads to fortuity in ABJM theory | 2025-12-29 | core |
 | [2512.12674](https://arxiv.org/abs/2512.12674) | Fortuity and relevant deformation | 2025-12-14 | core |
+| [2512.07771](https://arxiv.org/abs/2512.07771) | Loop Corrected Supercharges from Holomorphic Anomalies | 2025-12-08 | background |
 | [2512.04146](https://arxiv.org/abs/2512.04146) | Fortuity in ABJM | 2025-12-03 | core |
 | [2512.02103](https://arxiv.org/abs/2512.02103) | To gauge or to double gauge? Matrix models, global symmetry, and black hole cohomologies | 2025-12-01 | core |
 | [2511.23294](https://arxiv.org/abs/2511.23294) | Fortuity and R-charge concentration in the D1-D5 CFT | 2025-11-28 | core |
@@ -58,14 +59,18 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 | [2412.08695](https://arxiv.org/abs/2412.08695) | Brane-fused black hole operators | 2024-12-11 | core |
 | [2412.06902](https://arxiv.org/abs/2412.06902) | Fortuity in SYK Models | 2024-12-09 | core |
 | [2407.19387](https://arxiv.org/abs/2407.19387) | BPS Chaos | 2024-07-28 | core |
+| [2403.13049](https://arxiv.org/abs/2403.13049) | Higher Operations in Perturbation Theory | 2024-03-19 | background |
 | [2402.10129](https://arxiv.org/abs/2402.10129) | Holographic covering and the fortuity of black holes | 2024-02-15 | core |
 | [2312.16443](https://arxiv.org/abs/2312.16443) | Finite N black hole cohomologies | 2023-12-27 | background |
 | [2306.04693](https://arxiv.org/abs/2306.04693) | Following Black Hole States | 2023-06-07 | background |
+| [2306.01039](https://arxiv.org/abs/2306.01039) | Semi-Chiral Operators in 4d N=1 Gauge Theories | 2023-06-01 | background |
 | [2304.10155](https://arxiv.org/abs/2304.10155) | Towards quantum black hole microstates | 2023-04-20 | background |
 | [2209.06728](https://arxiv.org/abs/2209.06728) | Words to describe a black hole | 2022-09-14 | background |
+| [2207.14321](https://arxiv.org/abs/2207.14321) | Feynman Diagrams in Four-Dimensional Holomorphic Theories and the Operatope | 2022-07-28 | background |
 
 ## Incremental additions
 
 - 19 November 2026: added arXiv:2611.24160 after checking its official arXiv record.
 - 20 November 2026: added arXiv:2611.23173 after checking its official arXiv record. The Pfaffian and trace coverings are distinguished in the summary; all-orders protection is a perturbative statement.
 - 22 November 2026: added arXiv:2604.23549. Its primary subject is math.RT and it is cross-listed in hep-th. The [paper](https://arxiv.org/html/2604.23549v1) distinguishes the first-order pairing from the conjecture of full quantum duality.
+- 22 November 2026: added four background papers on quantum corrections. The arXiv records above give the original submission dates. Published versions: [JHEP 05 (2024) 245](https://doi.org/10.1007/JHEP05%282024%29245), [JHEP 08 (2026) 089](https://doi.org/10.1007/JHEP08%282026%29089), [JHEP 05 (2025) 230](https://doi.org/10.1007/JHEP05%282025%29230), [JHEP 07 (2023) 127](https://doi.org/10.1007/JHEP07%282023%29127).
