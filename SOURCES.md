@@ -2,7 +2,7 @@
 
 Initial collection checked: 13 November 2026.
 
-Latest addition checked: 20 November 2026 — arXiv:2611.23173, using the official arXiv abstract and submission metadata. This incremental update adds one paper; it does not represent a new survey of the full literature.
+Latest addition checked: 22 November 2026 — arXiv:2604.23549, using the official arXiv abstract and submission metadata. This incremental update adds one paper; it does not represent a new survey of the full literature.
 
 This collection contains verified arXiv hep-th records about fortuity and selected supporting literature. Discovery used searches for fortuity, fortuitous cohomology, monotone states, and black-hole cohomologies, followed by reference chaining, including the bibliography of arXiv:2611.04722. Current abstract pages were used for titles, authors, subject categories, summaries and original submission dates; HTML versions were used where needed.
 
@@ -36,6 +36,7 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 | [2606.20353](https://arxiv.org/abs/2606.20353) | Fortuity beyond counting: an explicit construction | 2026-06-18 | core |
 | [2605.16254](https://arxiv.org/abs/2605.16254) | Fortuity and Complexity in a Simple Quark Model | 2026-05-15 | core |
 | [2604.27164](https://arxiv.org/abs/2604.27164) | BPS spectra of Tr[Ψ^p] matrix models for odd p | 2026-04-29 | core |
+| [2604.23549](https://arxiv.org/abs/2604.23549) | Super-Chevalley Restriction and Relative Lie Algebra Cohomology over the 2\|3 Algebra | 2026-04-26 | core |
 | [2604.23287](https://arxiv.org/abs/2604.23287) | Chaos of Berry curvature for BPS microstates | 2026-04-25 | background |
 | [2604.15600](https://arxiv.org/abs/2604.15600) | Secondary invariants and non-perturbative states | 2026-04-17 | background |
 | [2603.18138](https://arxiv.org/abs/2603.18138) | The Resolved Elliptic Genus and the D1-D5 CFT | 2026-03-18 | background |
@@ -67,3 +68,4 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 
 - 19 November 2026: added arXiv:2611.24160 after checking its official arXiv record.
 - 20 November 2026: added arXiv:2611.23173 after checking its official arXiv record. The Pfaffian and trace coverings are distinguished in the summary; all-orders protection is a perturbative statement.
+- 22 November 2026: added arXiv:2604.23549. Its primary subject is math.RT and it is cross-listed in hep-th. The [paper](https://arxiv.org/html/2604.23549v1) distinguishes the first-order pairing from the conjecture of full quantum duality.

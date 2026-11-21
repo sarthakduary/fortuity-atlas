@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "scope": "Research bibliography of arXiv hep-th papers centrally developing or applying fortuity, plus selected direct precursors. Current arXiv titles and summaries, dated by first submission. Broader related literature remains selective.",
   "papers": [
     {
@@ -300,6 +300,29 @@
       "summary": "Studies fermionic matrix models with odd-power supercharges, computing finite-rank BPS multiplicities and Hamiltonians. Rank projections define a stable-image test for fortuity; identification of particular classes is conditional on reported numerical vanishings at larger rank.",
       "url": "https://arxiv.org/abs/2604.27164",
       "pdf": "https://arxiv.org/pdf/2604.27164"
+    },
+    {
+      "id": "2604.23549",
+      "title": "Super-Chevalley Restriction and Relative Lie Algebra Cohomology over the 2|3 Algebra",
+      "authors": [
+        "Chi-Ming Chang"
+      ],
+      "date": "2026-04-26",
+      "category": "math.RT",
+      "crossListed": [
+        "hep-th",
+        "math-ph",
+        "math.QA"
+      ],
+      "topics": [
+        "N=4 SYM",
+        "General framework",
+        "Quantum corrections"
+      ],
+      "kind": "core",
+      "summary": "Describes fortuitous 1/16-BPS classes as finite-rank cohomology classes outside the image of restriction from stable rank. Examples occur at level 24 for sl(2) and level 18 for so(7). In so(7), the first quantum correction pairs a fortuitous class with a non-Cartan class, supporting a proposed restoration of duality with sp(6).",
+      "url": "https://arxiv.org/abs/2604.23549",
+      "pdf": "https://arxiv.org/pdf/2604.23549"
     },
     {
       "id": "2604.23287",

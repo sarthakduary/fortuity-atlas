@@ -12,7 +12,7 @@
   function bibtex(paper) {
     const tex = (value) => String(value).replace(/\\/g, '\\textbackslash{}').replace(/([&%#_])/g, '\\$1').replace(/Ψ/g, '\\ensuremath{\\Psi}').replace(/\^/g, '\\textasciicircum{}');
     const author = (name) => name === 'Robert de Mello Koch' ? '{de Mello Koch}, Robert' : name === 'Leonardo Pipolo de Gioia' ? '{Pipolo de Gioia}, Leonardo' : tex(name);
-    return `@misc{arxiv${paper.id.replace(/[^a-z0-9]/gi, '')},\n  title = {{${tex(paper.title)}}},\n  author = {${paper.authors.map(author).join(' and ')}},\n  year = {${paper.date.slice(0, 4)}},\n  eprint = {${paper.id}},\n  archivePrefix = {arXiv},\n  primaryClass = {hep-th},\n  url = {${arxivUrl(paper)}}\n}`;
+    return `@misc{arxiv${paper.id.replace(/[^a-z0-9]/gi, '')},\n  title = {{${tex(paper.title)}}},\n  author = {${paper.authors.map(author).join(' and ')}},\n  year = {${paper.date.slice(0, 4)}},\n  eprint = {${paper.id}},\n  archivePrefix = {arXiv},\n  primaryClass = {${tex(paper.category || 'hep-th')}},\n  url = {${arxivUrl(paper)}}\n}`;
   }
   function notify(message) {
     const toast = $('#toast');
@@ -82,7 +82,7 @@
       if (!response.ok) throw new Error('Could not load bibliography');
       const data = await response.json();
       if (!Array.isArray(data.papers)) throw new Error('Invalid bibliography');
-      papers = data.papers.map((paper) => ({...paper, topics: paper.topics || [], authors: Array.isArray(paper.authors) ? paper.authors : [paper.authors], searchText: normalize([paper.title, ...(Array.isArray(paper.authors) ? paper.authors : [paper.authors]), paper.id, paper.summary, ...(paper.topics || []), paper.kind, paper.category].join(' '))}));
+      papers = data.papers.map((paper) => ({...paper, topics: paper.topics || [], authors: Array.isArray(paper.authors) ? paper.authors : [paper.authors], searchText: normalize([paper.title, ...(Array.isArray(paper.authors) ? paper.authors : [paper.authors]), paper.id, paper.summary, ...(paper.topics || []), paper.kind, paper.category, ...(paper.crossListed || [])].join(' '))}));
       $('#total-count').textContent = papers.length;
       if (data.updated) $('#verified-date').textContent = dateText(data.updated);
       const years = [...new Set(papers.map((paper) => paper.date.slice(0, 4)))].sort().reverse();
