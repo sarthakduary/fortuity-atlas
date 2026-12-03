@@ -1,7 +1,26 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-03",
   "scope": "Research bibliography of arXiv hep-th papers centrally developing or applying fortuity, plus selected direct precursors. Current arXiv titles and summaries, dated by first submission. Broader related literature remains selective.",
   "papers": [
+    {
+      "id": "2612.00130",
+      "title": "Modave Lecture Notes: Operators, Index, Black Holes and Fortuity in N=4 Super-Yang-Mills",
+      "authors": [
+        "Siyul Lee"
+      ],
+      "date": "2026-11-30",
+      "category": "hep-th",
+      "topics": [
+        "N=4 SYM",
+        "General framework",
+        "Quantum corrections"
+      ],
+      "kind": "lecture",
+      "summary": "These lectures connect the superconformal index of N=4 SYM to the entropy of supersymmetric AdS₅ black holes, then turn to individual BPS operators. The final lecture reviews how to count and construct fortuitous operators, their composite structure, black-hole hair, and quantum corrections.",
+      "note": "Lecture notes from the 22nd Modave Summer School in Mathematical Physics (2026), 78 pages.",
+      "url": "https://arxiv.org/abs/2612.00130",
+      "pdf": "https://arxiv.org/pdf/2612.00130"
+    },
     {
       "id": "2611.24160",
       "title": "Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring",

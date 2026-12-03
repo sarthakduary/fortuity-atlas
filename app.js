@@ -2,6 +2,7 @@
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const els = {search: $('#search'), year: $('#year'), kind: $('#kind'), sort: $('#sort'), topics: $('#topic-filters'), papers: $('#papers'), count: $('#results-count'), empty: $('#empty-state'), error: $('#load-error')};
+  const kindLabels = new Map(Array.from(els.kind.options, option => [option.value, option.textContent]));
   let papers = [];
   let topic = 'all';
   let toastTimer;
@@ -14,7 +15,7 @@
     const author = (name) => name === 'Robert de Mello Koch' ? '{de Mello Koch}, Robert' : name === 'Leonardo Pipolo de Gioia' ? '{Pipolo de Gioia}, Leonardo' : tex(name);
     const pub = paper.publication;
     const journalFields = pub ? `  journal = {${tex(pub.journal)}},\n  volume = {${tex(pub.volume)}},\n  pages = {${tex(pub.article)}},\n  doi = {${tex(pub.doi)}},\n` : '';
-    return `@${pub ? 'article' : 'misc'}{arxiv${paper.id.replace(/[^a-z0-9]/gi, '')},\n  title = {{${tex(paper.title)}}},\n  author = {${paper.authors.map(author).join(' and ')}},\n  year = {${pub?.year || paper.date.slice(0, 4)}},\n${journalFields}  eprint = {${paper.id}},\n  archivePrefix = {arXiv},\n  primaryClass = {${tex(paper.category || 'hep-th')}},\n  url = {${arxivUrl(paper)}}\n}`;
+    return `@${pub ? 'article' : 'misc'}{arxiv${paper.id.replace(/[^a-z0-9]/gi, '')},\n  title = {{${tex(paper.title)}}},\n  author = {${paper.authors.map(author).join(' and ')}},\n  year = {${pub?.year || paper.date.slice(0, 4)}},\n${journalFields}${paper.note ? `  note = {${tex(paper.note)}},\n` : ''}  eprint = {${paper.id}},\n  archivePrefix = {arXiv},\n  primaryClass = {${tex(paper.category || 'hep-th')}},\n  url = {${arxivUrl(paper)}}\n}`;
   }
   function notify(message) {
     const toast = $('#toast');
@@ -40,7 +41,7 @@
     els.count.innerHTML = `Showing <strong>${filtered.length}</strong> of <strong>${papers.length}</strong> papers`;
     els.empty.hidden = filtered.length !== 0;
     els.papers.innerHTML = filtered.map((paper) => `<article class="paper" aria-labelledby="paper-${esc(paper.id)}">
-      <div class="paper-meta"><time class="paper-date" datetime="${esc(paper.date)}">${esc(dateText(paper.date))}</time><a class="paper-id" href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer" aria-label="arXiv ${esc(paper.id)}">${esc(paper.id)}</a><span class="paper-kind">${paper.kind === 'background' ? 'Background' : 'Core research'}</span></div>
+      <div class="paper-meta"><time class="paper-date" datetime="${esc(paper.date)}">${esc(dateText(paper.date))}</time><a class="paper-id" href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer" aria-label="arXiv ${esc(paper.id)}">${esc(paper.id)}</a><span class="paper-kind">${esc(kindLabels.get(paper.kind))}</span></div>
       <div class="paper-content"><h3 class="paper-title" id="paper-${esc(paper.id)}"><a href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer">${esc(paper.title)}</a></h3><p class="paper-authors">${paper.authors.map(esc).join(' · ')}${journalReference(paper)}</p><div class="paper-topics">${paper.topics.map((tag) => `<span class="paper-tag">${esc(tag)}</span>`).join('')}</div><details class="paper-summary"><summary>Read summary <span class="chevron" aria-hidden="true">+</span></summary><p>${esc(paper.summary)}</p></details></div>
       <div class="paper-links"><a href="${arxivUrl(paper)}" target="_blank" rel="noopener noreferrer" aria-label="Read ${esc(paper.title)} on arXiv">arXiv <span aria-hidden="true">↗</span></a><a href="${arxivUrl(paper, true)}" target="_blank" rel="noopener noreferrer" aria-label="Open PDF of ${esc(paper.title)}">PDF <span aria-hidden="true">↗</span></a><button class="cite-button" type="button" data-cite="${esc(paper.id)}" aria-label="Copy BibTeX for ${esc(paper.title)}">Copy BibTeX</button></div>
     </article>`).join('');
@@ -90,7 +91,7 @@
       if (!response.ok) throw new Error('Could not load bibliography');
       const data = await response.json();
       if (!Array.isArray(data.papers)) throw new Error('Invalid bibliography');
-      papers = data.papers.map((paper) => ({...paper, topics: paper.topics || [], authors: Array.isArray(paper.authors) ? paper.authors : [paper.authors], searchText: normalize([paper.title, ...(Array.isArray(paper.authors) ? paper.authors : [paper.authors]), paper.id, paper.summary, ...(paper.topics || []), paper.kind, paper.category, ...(paper.crossListed || [])].join(' '))}));
+      papers = data.papers.map((paper) => ({...paper, topics: paper.topics || [], authors: Array.isArray(paper.authors) ? paper.authors : [paper.authors], searchText: normalize([paper.title, ...(Array.isArray(paper.authors) ? paper.authors : [paper.authors]), paper.id, paper.summary, ...(paper.topics || []), kindLabels.get(paper.kind), paper.category, ...(paper.crossListed || [])].join(' '))}));
       $('#total-count').textContent = papers.length;
       if (data.updated) $('#verified-date').textContent = dateText(data.updated);
       const years = [...new Set(papers.map((paper) => paper.date.slice(0, 4)))].sort().reverse();
@@ -98,9 +99,9 @@
       const topics = [...new Set(papers.flatMap((paper) => paper.topics))].sort((a, b) => a.localeCompare(b));
       els.topics.innerHTML += topics.map((label) => `<button type="button" class="topic-chip" data-topic="${esc(label)}" aria-pressed="false">${esc(label)}</button>`).join('');
       render();
-      // The bibliography changes the height above About after the initial anchor jump.
-      if (window.location.hash === '#about') {
-        document.getElementById('about').scrollIntoView({behavior: 'instant', block: 'start'});
+      const targetId = window.location.hash.slice(1);
+      if (targetId === 'about' || targetId.startsWith('paper-')) {
+        document.getElementById(targetId)?.scrollIntoView({behavior: 'instant', block: 'start'});
       }
     } catch (error) {
       els.error.hidden = false; els.count.textContent = 'Collection unavailable'; $('#download-bib').disabled = true;

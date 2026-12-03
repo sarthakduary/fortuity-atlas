@@ -2,7 +2,9 @@
 
 Initial collection checked: 13 November 2026.
 
-Latest additions checked: 22 November 2026. Four papers on perturbative methods were added under Quantum corrections.
+Latest addition checked on 3 December 2026. The Modave lecture notes are listed under Lecture notes.
+
+On 22 November 2026, four papers on perturbative methods were added under Quantum corrections.
 
 This collection contains verified arXiv hep-th records about fortuity and selected supporting literature. Discovery used searches for fortuity, fortuitous cohomology, monotone states, and black-hole cohomologies, followed by reference chaining, including the bibliography of arXiv:2611.04722. Current abstract pages were used for titles, authors, subject categories, summaries and original submission dates; HTML versions were used where needed.
 
@@ -10,7 +12,7 @@ It is a curated snapshot, not a guaranteed exhaustive search of all arXiv full t
 
 ## Classification
 
-Core: papers developing, applying or testing fortuity, monotone/fortuitous cohomology or their direct mechanisms. Background: selected antecedents and directly related methods or microstate studies. Classifications and summaries are editorial. A paper’s presence is not a claim that its candidate states survive all quantum corrections.
+Core: papers developing, applying or testing fortuity, monotone/fortuitous cohomology or their direct mechanisms. Background: selected antecedents and directly related methods or microstate studies. Lecture notes provide pedagogical accounts of the subject. Classifications and summaries are editorial. A paper’s presence is not a claim that its candidate states survive all quantum corrections.
 
 ## Version-sensitive correction
 
@@ -20,6 +22,7 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 
 | arXiv | Title | Original submission | Scope |
 | --- | --- | --- | --- |
+| [2612.00130](https://arxiv.org/abs/2612.00130) | Modave Lecture Notes: Operators, Index, Black Holes and Fortuity in N=4 Super-Yang-Mills | 2026-11-30 | lecture notes |
 | [2611.24160](https://arxiv.org/abs/2611.24160) | Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring | 2026-11-18 | core |
 | [2611.23173](https://arxiv.org/abs/2611.23173) | The Pfaffian sector of SO(2N) BPS cohomology: brane excitations, triality and fortuity | 2026-11-17 | core |
 | [2611.13097](https://arxiv.org/abs/2611.13097) | BPS Bootstrap | 2026-11-09 | background |
