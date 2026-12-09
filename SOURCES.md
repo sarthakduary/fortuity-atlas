@@ -2,7 +2,9 @@
 
 Initial collection checked: 13 November 2026.
 
-Latest addition checked on 3 December 2026. The Modave lecture notes are listed under Lecture notes.
+Latest addition checked on 9 December 2026. The paper on non-perturbative BPS lifting is listed under Core research.
+
+On 3 December 2026, the Modave lecture notes were added under Lecture notes.
 
 On 22 November 2026, four papers on perturbative methods were added under Quantum corrections.
 
@@ -22,6 +24,7 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 
 | arXiv | Title | Original submission | Scope |
 | --- | --- | --- | --- |
+| [2612.11948](https://arxiv.org/abs/2612.11948) | Non-perturbative constraints on BPS lifting in N=4 super Yang-Mills theory | 2026-12-07 | core |
 | [2612.00130](https://arxiv.org/abs/2612.00130) | Modave Lecture Notes: Operators, Index, Black Holes and Fortuity in N=4 Super-Yang-Mills | 2026-11-30 | lecture notes |
 | [2611.24160](https://arxiv.org/abs/2611.24160) | Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring | 2026-11-18 | core |
 | [2611.23173](https://arxiv.org/abs/2611.23173) | The Pfaffian sector of SO(2N) BPS cohomology: brane excitations, triality and fortuity | 2026-11-17 | core |

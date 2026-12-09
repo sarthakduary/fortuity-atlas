@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "scope": "Research bibliography of arXiv hep-th papers centrally developing or applying fortuity, plus selected direct precursors. Current arXiv titles and summaries, dated by first submission. Broader related literature remains selective.",
   "papers": [
+    {
+      "id": "2612.11948",
+      "title": "Non-perturbative constraints on BPS lifting in N=4 super Yang-Mills theory",
+      "authors": [
+        "Tanay Kibe",
+        "Sam van Leuven",
+        "Kayleigh Mathieson"
+      ],
+      "date": "2026-12-07",
+      "category": "hep-th",
+      "topics": [
+        "N=4 SYM",
+        "Quantum corrections",
+        "BMN"
+      ],
+      "kind": "core",
+      "summary": "At finite rank, multi-trace operators that lift together in perturbation theory must pair a fortuitous source with a non-Coulomb target. The authors establish non-perturbative protection near weak coupling for the threshold SU(2) fortuitous class and a non-Coulomb SU(3) BMN monotone. Extending this protection to every finite coupling requires an additional analyticity assumption.",
+      "url": "https://arxiv.org/abs/2612.11948",
+      "pdf": "https://arxiv.org/pdf/2612.11948"
+    },
     {
       "id": "2612.00130",
       "title": "Modave Lecture Notes: Operators, Index, Black Holes and Fortuity in N=4 Super-Yang-Mills",
