@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-24",
   "scope": "Research bibliography of arXiv hep-th papers centrally developing or applying fortuity, plus selected direct precursors. Current arXiv titles and summaries, dated by first submission. Broader related literature remains selective.",
   "papers": [
+    {
+      "id": "2612.37300",
+      "title": "Fortuitous operators in the six-dimensional A1 (2,0) theory",
+      "authors": [
+        "Hee-Cheol Kim",
+        "Jehyun Lee",
+        "Jaewon Song"
+      ],
+      "date": "2026-12-22",
+      "category": "hep-th",
+      "topics": [
+        "6d (2,0)",
+        "Other models"
+      ],
+      "kind": "core",
+      "summary": "The refined index and a count of stress-tensor composites establish the existence of at least one fermionic fortuitous flavor quintet at order q²⁷. At the earlier order q^(45/2), the index requires a fortuitous operator if a particular fermionic doublet is Q-exact.",
+      "url": "https://arxiv.org/abs/2612.37300",
+      "pdf": "https://arxiv.org/pdf/2612.37300"
+    },
+    {
+      "id": "2612.30005",
+      "title": "Following Black Hole microstates in the D1D5 system",
+      "authors": [
+        "Chi-Ming Chang",
+        "Haoyu Zhang"
+      ],
+      "date": "2026-12-18",
+      "category": "hep-th",
+      "topics": [
+        "D1–D5",
+        "Quantum corrections"
+      ],
+      "kind": "core",
+      "summary": "At second order around the T⁴ orbifold point, the authors track energy levels as functions of the rank N. Fortuitous states reach the BPS bound only at special integer ranks. The authors conjecture that the monotone partition function stabilizes at large N and agrees with the supergravity multi-graviton count.",
+      "url": "https://arxiv.org/abs/2612.30005",
+      "pdf": "https://arxiv.org/pdf/2612.30005"
+    },
+    {
+      "id": "2612.27358",
+      "title": "Binary black hole cohomologies",
+      "authors": [
+        "Seok Kim",
+        "Jiyoo Park"
+      ],
+      "date": "2026-12-16",
+      "category": "hep-th",
+      "topics": [
+        "N=4 SYM"
+      ],
+      "kind": "core",
+      "summary": "In perturbative SU(2) N=4 SYM, two copies of the lightest black-hole operator with J derivatives form a nontrivial cohomology class for J ≥ 7. Pairing that operator with a spin-S supergraviton gives nontrivial classes for J + S ≥ 2, which the authors interpret as gray galaxy microstates.",
+      "url": "https://arxiv.org/abs/2612.27358",
+      "pdf": "https://arxiv.org/pdf/2612.27358"
+    },
     {
       "id": "2612.11948",
       "title": "Non-perturbative constraints on BPS lifting in N=4 super Yang-Mills theory",

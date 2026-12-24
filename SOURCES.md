@@ -2,7 +2,9 @@
 
 Initial collection checked: 13 November 2026.
 
-Latest addition checked on 9 December 2026. The paper on non-perturbative BPS lifting is listed under Core research.
+On 24 December 2026, three core papers were added on the six-dimensional A1 (2,0) theory, D1–D5 microstates, and binary black hole cohomologies. The six-dimensional result was checked against [version 1](https://arxiv.org/pdf/2612.37300v1).
+
+On 9 December 2026, the paper on non-perturbative BPS lifting was added under Core research.
 
 On 3 December 2026, the Modave lecture notes were added under Lecture notes.
 
@@ -24,6 +26,9 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 
 | arXiv | Title | Original submission | Scope |
 | --- | --- | --- | --- |
+| [2612.37300](https://arxiv.org/abs/2612.37300) | Fortuitous operators in the six-dimensional A1 (2,0) theory | 2026-12-22 | core |
+| [2612.30005](https://arxiv.org/abs/2612.30005) | Following Black Hole microstates in the D1D5 system | 2026-12-18 | core |
+| [2612.27358](https://arxiv.org/abs/2612.27358) | Binary black hole cohomologies | 2026-12-16 | core |
 | [2612.11948](https://arxiv.org/abs/2612.11948) | Non-perturbative constraints on BPS lifting in N=4 super Yang-Mills theory | 2026-12-07 | core |
 | [2612.00130](https://arxiv.org/abs/2612.00130) | Modave Lecture Notes: Operators, Index, Black Holes and Fortuity in N=4 Super-Yang-Mills | 2026-11-30 | lecture notes |
 | [2611.24160](https://arxiv.org/abs/2611.24160) | Holomorphic Feynman diagrams in four dimensions and the quantum BPS ring | 2026-11-18 | core |
