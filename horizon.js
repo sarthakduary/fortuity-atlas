@@ -1,9 +1,9 @@
 'use strict';
 
 (() => {
-  const model = document.querySelector('.model');
-  const button = document.getElementById('motion');
-  const canvas = model.querySelector('canvas');
+  const preview = document.currentScript.dataset.preview;
+  const canvas = preview ? document.getElementById(preview) : document.querySelector('.model canvas');
+  const model = canvas.parentElement;
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
 
@@ -129,6 +129,19 @@
     }
   }
 
+  function drawFrame(elapsed, tilt) {
+    const bank = Math.sin(elapsed * 0.24) * 1.8 + tilt;
+    const zoom = 1.01 - 0.01 * Math.cos(elapsed * 0.31);
+    model.style.transform = 'translate(-50%, -50%) rotate(' + bank + 'deg) scale(' + zoom + ')';
+    drawStreams(elapsed);
+  }
+
+  if (preview) {
+    window.registerAtlasPreview(canvas, (time, x, y) => drawFrame(time, y * 10 - x * 3));
+    return;
+  }
+
+  const button = document.getElementById('motion');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let paused = reduced.matches;
   let visible = false;
@@ -145,10 +158,7 @@
     previousTime = now;
     elapsed += Math.min(delta, 75) / 1000;
     tilt += (targetTilt - tilt) * 0.09;
-    const bank = Math.sin(elapsed * 0.24) * 1.8 + tilt;
-    const zoom = 1.01 - 0.01 * Math.cos(elapsed * 0.31);
-    model.style.transform = 'translate(-50%, -50%) rotate(' + bank + 'deg) scale(' + zoom + ')';
-    drawStreams(elapsed);
+    drawFrame(elapsed, tilt);
   }
 
   function syncPlayback() {
