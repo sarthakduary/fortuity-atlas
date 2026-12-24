@@ -3,99 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080c16">
-  <meta name="description" content="Explore Sarthak Duary’s research atlases on fortuity and black holes, Carroll–Weyl gauged null strings, and strings out of equilibrium.">
-  <title>String Theory &amp; Gravity · Research Atlases by Sarthak Duary</title>
-  <link rel="preload" href="../fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="home.css">
-  <script src="gallery.js" defer></script>
-  <script src="../horizon.js?v=gallery" data-preview="black-hole" defer></script>
-  <script src="/carroll-weyl-atlas/null-string.js?v=gallery" data-preview="null-string" defer></script>
-  <script src="/carroll-weyl-atlas/strings-out-of-equilibrium/tropical.js?v=gallery" data-preview="tropical" defer></script>
+  <title>String Theory &amp; Gravity · Research Atlases</title>
+  <link rel="canonical" href="https://sarthakduary.github.io/">
+  <meta http-equiv="refresh" content="0; url=/">
 </head>
 <body>
-  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="outward" viewBox="0 0 24 24">
-      <path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="star" viewBox="0 0 24 24">
-      <path d="M12 0C13 9 15 11 24 12C15 13 13 15 12 24C11 15 9 13 0 12C9 11 11 9 12 0Z" fill="currentColor"/>
-    </symbol>
-  </svg>
-  <header>
-    <div class="signature">
-      <svg viewBox="0 0 50 48" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
-        <circle cx="25" cy="24" r="16.4"/>
-        <ellipse cx="25" cy="24" rx="9.1" ry="21" transform="rotate(32 25 24)"/>
-        <ellipse cx="25" cy="24" rx="25" ry="6.6" transform="rotate(-27 25 24)"/>
-        <circle cx="11.5" cy="14.5" r="2.1" fill="currentColor"/>
-        <use href="#star" x="34" y="1" width="12" height="12" stroke="none"/>
-      </svg>
-      Sarthak Duary
-    </div>
-    <nav aria-label="Site controls">
-      <button id="about" type="button" aria-haspopup="dialog" hidden>About</button>
-      <a href="https://github.com/sarthakduary">GitHub <svg aria-hidden="true"><use href="#outward"/></svg></a>
-      <button id="motion" type="button" aria-label="Pause motion" hidden>
-        <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-          <path class="pause" d="M4.8 3h3.5v14H4.8zm7 0h3.5v14h-3.5z"/>
-          <path class="play" d="M5 2.8 17 10 5 17.2z"/>
-        </svg>
-        <span>Pause motion</span>
-      </button>
-    </nav>
-  </header>
-  <main>
-    <div class="intro">
-      <p class="eyebrow">Research atlases</p>
-      <h1>String Theory <em>&amp; Gravity</em></h1>
-    </div>
-    <div class="gallery">
-      <a class="atlas fortuity" href="/fortuity-atlas/" aria-labelledby="fortuity-title" aria-describedby="fortuity-description">
-        <div class="scene" aria-hidden="true">
-          <div class="model">
-            <img src="../accretion.webp" alt="" width="2100" height="1260">
-            <canvas id="black-hole"></canvas>
-          </div>
-        </div>
-        <h2 id="fortuity-title">Fortuity <em>Atlas</em></h2>
-        <p id="fortuity-description">Finite-rank BPS cohomology and the microstates of supersymmetric black holes.</p>
-        <span class="enter">Explore atlas <svg aria-hidden="true"><use href="#outward"/></svg></span>
-      </a>
-      <a class="atlas carroll" href="/carroll-weyl-atlas/" aria-labelledby="carroll-title" aria-describedby="carroll-description">
-        <div class="scene" aria-hidden="true">
-          <div class="model">
-            <img src="/carroll-weyl-atlas/worldsheet.webp" alt="" width="1500" height="1080">
-            <canvas id="null-string"></canvas>
-          </div>
-        </div>
-        <h2 id="carroll-title">Carroll–Weyl <em>Gauged Null Strings</em></h2>
-        <p id="carroll-description">Worldsheet geometry, BRST quantization and holography for tensionless strings.</p>
-        <span class="enter">Explore atlas <svg aria-hidden="true"><use href="#outward"/></svg></span>
-      </a>
-      <a class="atlas strings" href="/carroll-weyl-atlas/strings-out-of-equilibrium/" aria-labelledby="strings-title" aria-describedby="strings-description">
-        <div class="scene" aria-hidden="true">
-          <div class="model">
-            <img src="/carroll-weyl-atlas/strings-out-of-equilibrium/tropical.webp" alt="" width="1500" height="1080">
-            <canvas id="tropical"></canvas>
-          </div>
-        </div>
-        <h2 id="strings-title">Strings Out of <em>Equilibrium</em></h2>
-        <p id="strings-description">Schwinger–Keldysh worldsheets, tropical strings and real-time dynamics.</p>
-        <span class="enter">Explore atlas <svg aria-hidden="true"><use href="#outward"/></svg></span>
-      </a>
-    </div>
-  </main>
-  <dialog aria-labelledby="about-title">
-    <form method="dialog">
-      <button aria-label="Close" autofocus>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
-      </button>
-    </form>
-    <h2 id="about-title">About the <em>atlases</em></h2>
-    <p>Sarthak Duary curates these three collections of papers in string theory and gravity. Each atlas includes short summaries, topic filters and links to the original papers on arXiv.</p>
-    <p>The animations illustrate a black hole surrounded by an accretion disk, a null string tracing out its worldsheet, and a closed string splitting into two. In <em>Strings Out of Equilibrium</em>, select <strong>Show graph</strong> to see the worldsheet collapse to a tropical graph.</p>
-  </dialog>
+  <a href="/">String Theory &amp; Gravity — Research Atlases</a>
 </body>
 </html>
