@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "scope": "Research bibliography of arXiv hep-th papers centrally developing or applying fortuity, plus selected direct precursors. Current arXiv titles and summaries, dated by first submission. Broader related literature remains selective.",
   "papers": [
+    {
+      "id": "2612.48991",
+      "title": "Fortuity and Finite-Rank Relations on Coincident M5-Branes",
+      "authors": [
+        "Ji-Seong Chae"
+      ],
+      "date": "2026-12-30",
+      "category": "hep-th",
+      "topics": [
+        "6d (2,0)",
+        "ABJM"
+      ],
+      "kind": "core",
+      "summary": "Comparing the M5-brane index with exact graviton counts reveals a net excess of one fermionic primary in each of three charge sectors across the A₂ and A₃ theories. The identification of these states as fortuitous assumes coherent graviton lifts and a fixed-charge injection into the perturbative bulk. An independent calculation using the ABJM index reproduces all three index values.",
+      "url": "https://arxiv.org/abs/2612.48991",
+      "pdf": "https://arxiv.org/pdf/2612.48991"
+    },
     {
       "id": "2612.37300",
       "title": "Fortuitous operators in the six-dimensional A1 (2,0) theory",

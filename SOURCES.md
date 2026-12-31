@@ -2,6 +2,8 @@
 
 Initial collection checked: 13 November 2026.
 
+On 31 December 2026, the paper on finite-rank relations for coincident M5-branes was added under Core research after checking its [arXiv record](https://arxiv.org/abs/2612.48991).
+
 On 24 December 2026, three core papers were added on the six-dimensional A1 (2,0) theory, D1–D5 microstates, and binary black hole cohomologies. The six-dimensional result was checked against [version 1](https://arxiv.org/pdf/2612.37300v1).
 
 On 9 December 2026, the paper on non-perturbative BPS lifting was added under Core research.
@@ -26,6 +28,7 @@ Core: papers developing, applying or testing fortuity, monotone/fortuitous cohom
 
 | arXiv | Title | Original submission | Scope |
 | --- | --- | --- | --- |
+| [2612.48991](https://arxiv.org/abs/2612.48991) | Fortuity and Finite-Rank Relations on Coincident M5-Branes | 2026-12-30 | core |
 | [2612.37300](https://arxiv.org/abs/2612.37300) | Fortuitous operators in the six-dimensional A1 (2,0) theory | 2026-12-22 | core |
 | [2612.30005](https://arxiv.org/abs/2612.30005) | Following Black Hole microstates in the D1D5 system | 2026-12-18 | core |
 | [2612.27358](https://arxiv.org/abs/2612.27358) | Binary black hole cohomologies | 2026-12-16 | core |
